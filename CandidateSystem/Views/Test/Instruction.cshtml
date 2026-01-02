@@ -1,0 +1,114 @@
+﻿@model CandidateSystem.Models.Test
+@{
+    Layout = "_LayoutCandidate";
+    ViewData["Title"] = "Test Instructions";
+}
+
+<div class="container mt-5">
+    <div class="instructions-card mx-auto p-5 shadow-lg">
+        <h2 class="text-center text-dark fw-bold mb-4">@Model.TestName</h2>
+        <p class="text-center text-muted mb-4">Please read the instructions carefully before starting the test.</p>
+
+        <ul class="instructions-list mb-4">
+            <li>The test consists of <strong>multiple-choice questions</strong>.</li>
+            <li>Answer questions <strong>one by one</strong> in order.</li>
+            <li>Once you click <strong>Next</strong>, you <strong>cannot go back</strong>.</li>
+            <li>Test Duration: <strong>@Model.DurationMinutes minutes</strong>.</li>
+            <li>Do not refresh the page during the test.</li>
+            <li>Switching tabs or minimizing the browser is <strong>not allowed</strong>.</li>
+        </ul>
+
+        <div class="text-center">
+            <form asp-action="StartTest" method="post">
+                @Html.AntiForgeryToken()
+                <button type="submit" class="btn btn-primary btn-lg px-5">Start Test</button>
+            </form>
+        </div>
+    </div>
+</div>
+
+<style>
+    /* Glassmorphic Card */
+    .instructions-card {
+        max-width: 650px;
+        background: #ffffff;
+        border-radius: 15px;
+        box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+        border-left: 5px solid #2575fc;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+        .instructions-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 16px 40px rgba(0,0,0,0.2);
+        }
+
+    /* Typography */
+    h2 {
+        font-family: 'Roboto', sans-serif;
+        font-size: 2rem;
+    }
+
+    p {
+        font-size: 1rem;
+        color: #6c757d;
+    }
+
+    /* Instructions List */
+    .instructions-list {
+        list-style: none;
+        padding-left: 0;
+    }
+
+        .instructions-list li {
+            position: relative;
+            padding-left: 1.8rem;
+            font-size: 1rem;
+            margin-bottom: 0.8rem;
+            color: #333;
+        }
+
+            .instructions-list li::before {
+                content: "✔";
+                position: absolute;
+                left: 0;
+                color: #2575fc;
+                font-weight: bold;
+            }
+
+    /* Button */
+    .btn-primary {
+        background: linear-gradient(90deg, #2575fc 0%, #6a11cb 100%);
+        border: none;
+        font-weight: 600;
+        transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+        }
+
+    /* Responsive */
+    media (max-width: 767px) {
+        .instructions-card
+
+    {
+        padding: 3rem 2rem;
+    }
+
+    h2 {
+        font-size: 1.6rem;
+    }
+
+    .instructions-list li {
+        font-size: 0.95rem;
+    }
+
+    .btn-lg {
+        font-size: 1rem;
+        padding: 0.75rem 2.5rem;
+    }
+
+    }
+</style>

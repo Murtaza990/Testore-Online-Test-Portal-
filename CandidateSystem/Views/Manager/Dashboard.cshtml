@@ -1,0 +1,74 @@
+@{
+    Layout = "_LayoutManager";
+    ViewData["Title"] = "Dashboard";
+}
+
+<div class="container-fluid">
+    <!-- Welcome Section -->
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h1 class="display-5">Welcome <strong>Manager</strong></h1>
+            <p class="lead">Use the sidebar to manage candidates, questions, and view reports.</p>
+        </div>
+    </div>
+
+    <!-- Stats Cards -->
+    <div class="row g-4 mb-4">
+        <div class="col-md-3 col-sm-6">
+            <div class="card p-3 shadow-sm border">
+                <h6>Total Candidates</h6>
+                <h2 data-count="@ViewBag.TotalCandidates">0</h2>
+            </div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+            <div class="card p-3 shadow-sm border">
+                <h6>Cleared Reports</h6>
+                <h2 data-count="@ViewBag.ClearedReports">0</h2>
+            </div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+            <div class="card p-3 shadow-sm border">
+                <h6>Failed Tests</h6>
+                <h2 data-count="@ViewBag.FailedTests">0</h2>
+            </div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+            <div class="card p-3 shadow-sm border">
+                <h6>Pending Tests</h6>
+                <h2 data-count="@ViewBag.PendingTests">0</h2>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Action Buttons -->
+    <div class="row g-3">
+        <div class="col-md-3 col-sm-6">
+            <a href="/Manager/Candidates" class="btn btn-outline-primary w-100 py-3">Manage Candidates</a>
+        </div>
+        <div class="col-md-3 col-sm-6">
+            <a href="/Manager/QuestionList" class="btn btn-outline-success w-100 py-3">Manage Questions</a>
+        </div>
+        <div class="col-md-3 col-sm-6">
+            <a href="/Manager/Reports" class="btn btn-outline-warning w-100 py-3">View Reports</a>
+        </div>
+        <div class="col-md-3 col-sm-6">
+            <a href="/Manager/CourseList" class="btn btn-outline-info w-100 py-3">Manage Subjects</a>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // Animated count for stats cards
+        document.querySelectorAll('[data-count]').forEach(el => {
+            const target = +el.getAttribute('data-count');
+            let count = 0;
+            const step = Math.ceil(target / 100);
+            const interval = setInterval(() => {
+                count += step;
+                if (count >= target) { count = target; clearInterval(interval); }
+                el.innerText = count;
+            }, 20);
+        });
+    </script>
+}

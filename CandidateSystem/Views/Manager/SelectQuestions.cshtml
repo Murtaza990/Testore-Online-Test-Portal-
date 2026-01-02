@@ -1,0 +1,47 @@
+﻿@model List<CandidateSystem.Models.TestQuestion>
+@{
+    Layout = "_LayoutManager";
+    ViewBag.Title = "Select Questions for Test";
+    var test = ViewBag.Test as CandidateSystem.Models.Test;
+}
+
+<h2>Select Questions for Test: @test.TestName</h2>
+
+<form asp-action="SelectQuestions" method="post">
+    <input type="hidden" name="testId" value="@test.Id" />
+
+    <table class="table table-bordered mt-3">
+        <thead>
+            <tr>
+                <th>Select</th>
+                <th>Question</th>
+                <th>Option A</th>
+                <th>Option B</th>
+                <th>Option C</th>
+                <th>Option D</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var q in Model)
+            {
+                <tr>
+                    <td>
+                        <input type="checkbox" name="selectedQuestions" value="@q.Id" />
+                    </td>
+                    <td>@q.QuestionText</td>
+                    <td>@q.OptionA</td>
+                    <td>@q.OptionB</td>
+                    <td>@q.OptionC</td>
+                    <td>@q.OptionD</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <button type="submit" class="btn btn-success">Save Selected Questions</button>
+</form>
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}

@@ -1,0 +1,90 @@
+@model IEnumerable<CandidateSystem.Models.Candidate>
+@{
+    Layout = "_LayoutManager";
+    ViewData["Title"] = "Candidate List";
+}
+
+<h2 class="mb-4">Candidate List</h2>
+<a href="/Manager/AddCandidate" class="btn btn-primary mb-3">Add New Candidate</a>
+
+<div class="table-responsive" style="max-height: 500px; overflow-y: auto; border: 1px solid #343a40; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+    <table class="table table-hover table-striped mb-0">
+        <thead class="sticky-top table-dark" style="z-index: 10; box-shadow: 0 2px 2px -1px rgba(0,0,0,0.2);">
+            <tr>
+                <th>Full Name</th>
+                <th>Email</th>
+                <th>Username</th>
+                <th>Test Status</th>
+                <th>Score</th>
+                <th>Result</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                var latestResult = item.TestResults.OrderByDescending(r => r.TestDate).FirstOrDefault();
+                <tr>
+                    <td>@item.PersonalDetails?.FullName</td>
+                    <td>@item.PersonalDetails?.Email</td>
+                    <td>@item.Username</td>
+                    <td>
+                        <span class="badge @(item.IsTestCompleted ? "bg-success" : "bg-warning")">
+                            @(item.IsTestCompleted ? "Completed" : "Pending")
+                        </span>
+                    </td>
+                    <td>@(latestResult?.Score ?? 0)</td>
+                    <td>@(latestResult?.Status ?? "-")</td>
+                    <td>
+                        <a href="/Manager/EditCandidate/@item.Id" class="btn btn-sm btn-warning">Edit</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+
+<a href="/Manager/TransferToAptiClear" class="btn btn-secondary mt-3">Run Transfer Process (AptiClear)</a>
+
+<style>
+    /* Smooth vertical scroll for table */
+    .table-responsive::-webkit-scrollbar {
+        width: 8px;
+    }
+
+    .table-responsive::-webkit-scrollbar-track {
+        background: #2c2f33;
+        border-radius: 4px;
+    }
+
+    .table-responsive::-webkit-scrollbar-thumb {
+        background: #6c757d;
+        border-radius: 4px;
+    }
+
+        .table-responsive::-webkit-scrollbar-thumb:hover {
+            background: #495057;
+        }
+
+    /* Alternating row shading */
+    .table-hover tbody tr:nth-child(odd) {
+        background-color: #2c2f33;
+    }
+
+    /* Hover effect */
+    .table-hover tbody tr:hover {
+        background-color: #3a3f44;
+    }
+
+    /* Responsive adjustments for small devices */
+    media (max-width: 768px) {
+        .table-responsive {
+            font-size: 13px;
+            overflow-x: auto; /* horizontal scroll for small screens */
+        }
+
+        .table thead th, .table tbody td {
+            white-space: nowrap; /* prevent wrapping */
+        }
+    }
+</style>

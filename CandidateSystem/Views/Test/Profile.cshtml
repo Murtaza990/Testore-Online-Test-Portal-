@@ -1,0 +1,125 @@
+﻿@model CandidateSystem.Models.Candidate
+@{
+    Layout = "_LayoutCandidate";
+    ViewData["Title"] = "My Profile";
+}
+
+<div class="container my-5">
+    <h2 class="text-center text-dark fw-bold mb-5">My Profile</h2>
+
+    <div class="profile-card mx-auto p-4 p-md-5 shadow-lg">
+        <!-- Candidate Details Section -->
+        <h4 class="text-primary fw-bold mb-3 text-center">Candidate Details</h4>
+        <div class="row g-4 mb-4">
+            <div class="col-md-6">
+                <p><strong>Full Name:</strong> @Model.PersonalDetails?.FullName</p>
+                <p><strong>Email:</strong> @Model.PersonalDetails?.Email</p>
+                <p><strong>Phone:</strong> @Model.PersonalDetails?.Phone</p>
+                <p><strong>DOB:</strong> @Model.PersonalDetails?.DOB.ToString("dd-MM-yyyy")</p>
+                <p><strong>Address:</strong> @Model.PersonalDetails?.Address</p>
+            </div>
+            <div class="col-md-6">
+                <p><strong>Degree:</strong> @Model.EducationDetails?.Degree</p>
+                <p><strong>University:</strong> @Model.EducationDetails?.University</p>
+                <p><strong>Passing Year:</strong> @Model.EducationDetails?.PassingYear</p>
+                <p><strong>Percentage:</strong> @Model.EducationDetails?.Percentage</p>
+            </div>
+        </div>
+
+        <!-- Work & Assigned Test Section -->
+        <h5 class="text-secondary fw-semibold mb-3">Work & Assigned Test</h5>
+        <div class="row g-4 mb-4">
+            <div class="col-md-6">
+                <p><strong>Company:</strong> @Model.WorkExperience?.CompanyName</p>
+                <p><strong>Role:</strong> @Model.WorkExperience?.Role</p>
+                <p><strong>Experience:</strong> @Model.WorkExperience?.YearsOfExperience years</p>
+            </div>
+            <div class="col-md-6">
+                <p><strong>Course:</strong> @(Model.AssignedCourse != null ? Model.AssignedCourse.Name : "Not Assigned")</p>
+                <p><strong>Test:</strong> @(Model.AssignedTest != null ? Model.AssignedTest.TestName : "Not Assigned")</p>
+                <p><strong>Status:</strong> @(Model.IsTestCompleted ? "Completed" : "Pending")</p>
+            </div>
+        </div>
+
+        <!-- Test Stats Section -->
+        <h5 class="text-secondary fw-semibold mb-3">Test Stats</h5>
+        <div class="row g-3 text-center">
+            <div class="col-4 col-md-4">
+                <div class="stat-card p-3 shadow-sm">
+                    <h6 class="text-muted mb-1">Total Tests</h6>
+                    <h4 class="fw-bold">@ViewBag.TotalTests</h4>
+                </div>
+            </div>
+            <div class="col-4 col-md-4">
+                <div class="stat-card p-3 shadow-sm">
+                    <h6 class="text-muted mb-1">Passed</h6>
+                    <h4 class="text-success fw-bold">@ViewBag.PassedTests</h4>
+                </div>
+            </div>
+            <div class="col-4 col-md-4">
+                <div class="stat-card p-3 shadow-sm">
+                    <h6 class="text-muted mb-1">Failed</h6>
+                    <h4 class="text-danger fw-bold">@ViewBag.FailedTests</h4>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    /* Glassmorphic Profile Card */
+    .profile-card {
+        max-width: 900px;
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(12px);
+        border-radius: 20px;
+        padding: 2rem;
+        overflow: hidden;
+    }
+
+    /* Stat Cards */
+    .stat-card {
+        background: rgba(255, 255, 255, 0.9);
+        border-radius: 12px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+        .stat-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+    /* Typography */
+    h2, h4, h5, h6, p {
+        font-family: 'Roboto', sans-serif;
+    }
+
+    p {
+        margin-bottom: 0.6rem;
+        font-size: 0.95rem;
+        color: #333;
+    }
+
+    /* Horizontal line */
+    hr {
+        border-top: 1px solid rgba(0,0,0,0.1);
+    }
+
+    /* Scrollable behavior on mobile */
+    media (max-width: 767px) {
+        .profile-card
+
+    {
+        padding: 1.5rem;
+    }
+
+    .stat-card h4 {
+        font-size: 1.2rem;
+    }
+
+    .row.g-4 {
+        gap: 1rem !important;
+    }
+
+    }
+</style>

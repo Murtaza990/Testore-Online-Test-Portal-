@@ -1,0 +1,376 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|c:\\users\\pc\\downloads\\onlineaptitude (1)\\onlineaptitude\\candidatesystem\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|solutionrelative:candidatesystem\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|c:\\users\\pc\\downloads\\onlineaptitude (1)\\onlineaptitude\\candidatesystem\\views\\test\\question.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|solutionrelative:candidatesystem\\views\\test\\question.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|c:\\users\\pc\\downloads\\onlineaptitude (1)\\onlineaptitude\\candidatesystem\\views\\test\\instruction.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|solutionrelative:candidatesystem\\views\\test\\instruction.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|c:\\users\\pc\\downloads\\onlineaptitude (1)\\onlineaptitude\\candidatesystem\\views\\test\\completetest.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|solutionrelative:candidatesystem\\views\\test\\completetest.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|c:\\users\\pc\\downloads\\onlineaptitude (1)\\onlineaptitude\\candidatesystem\\views\\test\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|solutionrelative:candidatesystem\\views\\test\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|c:\\users\\pc\\downloads\\onlineaptitude (1)\\onlineaptitude\\candidatesystem\\models\\testquestionmapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|solutionrelative:candidatesystem\\models\\testquestionmapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|c:\\users\\pc\\downloads\\onlineaptitude (1)\\onlineaptitude\\candidatesystem\\models\\testmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|solutionrelative:candidatesystem\\models\\testmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|c:\\users\\pc\\downloads\\onlineaptitude (1)\\onlineaptitude\\candidatesystem\\models\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|solutionrelative:candidatesystem\\models\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|c:\\users\\pc\\downloads\\onlineaptitude (1)\\onlineaptitude\\candidatesystem\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|solutionrelative:candidatesystem\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|c:\\users\\pc\\downloads\\onlineaptitude (1)\\onlineaptitude\\candidatesystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|solutionrelative:candidatesystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|c:\\users\\pc\\downloads\\onlineaptitude (1)\\onlineaptitude\\candidatesystem\\views\\manager\\questionlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|solutionrelative:candidatesystem\\views\\manager\\questionlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|c:\\users\\pc\\downloads\\onlineaptitude (1)\\onlineaptitude\\candidatesystem\\views\\shared\\_layoutcandidate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|solutionrelative:candidatesystem\\views\\shared\\_layoutcandidate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|c:\\users\\pc\\downloads\\onlineaptitude (1)\\onlineaptitude\\candidatesystem\\views\\manager\\candidatelist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|solutionrelative:candidatesystem\\views\\manager\\candidatelist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|c:\\users\\pc\\downloads\\onlineaptitude (1)\\onlineaptitude\\candidatesystem\\views\\manager\\courselist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|solutionrelative:candidatesystem\\views\\manager\\courselist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|c:\\users\\pc\\downloads\\onlineaptitude (1)\\onlineaptitude\\candidatesystem\\views\\manager\\reports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|solutionrelative:candidatesystem\\views\\manager\\reports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|c:\\users\\pc\\downloads\\onlineaptitude (1)\\onlineaptitude\\candidatesystem\\views\\manager\\apticlearlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|solutionrelative:candidatesystem\\views\\manager\\apticlearlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|c:\\users\\pc\\downloads\\onlineaptitude (1)\\onlineaptitude\\candidatesystem\\views\\manager\\testlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|solutionrelative:candidatesystem\\views\\manager\\testlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|c:\\users\\pc\\downloads\\onlineaptitude (1)\\onlineaptitude\\candidatesystem\\wwwroot\\css\\login.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|solutionrelative:candidatesystem\\wwwroot\\css\\login.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|c:\\users\\pc\\downloads\\onlineaptitude (1)\\onlineaptitude\\candidatesystem\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|solutionrelative:candidatesystem\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|c:\\users\\pc\\downloads\\onlineaptitude (1)\\onlineaptitude\\candidatesystem\\views\\shared\\_layoutmanager.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|solutionrelative:candidatesystem\\views\\shared\\_layoutmanager.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|c:\\users\\pc\\downloads\\onlineaptitude (1)\\onlineaptitude\\candidatesystem\\wwwroot\\css\\adminlayout.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{C582723B-EDF7-4E8E-91F5-22FE8A45C1C6}|CandidateSystem\\CandidateSystem.csproj|solutionrelative:candidatesystem\\wwwroot\\css\\adminlayout.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CompleteTest.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Views\\Test\\CompleteTest.cshtml",
+              "RelativeDocumentMoniker": "CandidateSystem\\Views\\Test\\CompleteTest.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Views\\Test\\CompleteTest.cshtml",
+              "RelativeToolTip": "CandidateSystem\\Views\\Test\\CompleteTest.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-20T10:11:06.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Views\\Test\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "CandidateSystem\\Views\\Test\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Views\\Test\\Dashboard.cshtml",
+              "RelativeToolTip": "CandidateSystem\\Views\\Test\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-20T10:11:01.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TestModels.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Models\\TestModels.cs",
+              "RelativeDocumentMoniker": "CandidateSystem\\Models\\TestModels.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Models\\TestModels.cs",
+              "RelativeToolTip": "CandidateSystem\\Models\\TestModels.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAkwD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T06:05:35.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Test.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Models\\Test.cs",
+              "RelativeDocumentMoniker": "CandidateSystem\\Models\\Test.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Models\\Test.cs",
+              "RelativeToolTip": "CandidateSystem\\Models\\Test.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T06:05:32.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Instruction.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Views\\Test\\Instruction.cshtml",
+              "RelativeDocumentMoniker": "CandidateSystem\\Views\\Test\\Instruction.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Views\\Test\\Instruction.cshtml",
+              "RelativeToolTip": "CandidateSystem\\Views\\Test\\Instruction.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-20T05:47:46.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "CandidateSystem\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Properties\\launchSettings.json",
+              "RelativeToolTip": "CandidateSystem\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-20T05:27:49.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TestController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Controllers\\TestController.cs",
+              "RelativeDocumentMoniker": "CandidateSystem\\Controllers\\TestController.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Controllers\\TestController.cs*",
+              "RelativeToolTip": "CandidateSystem\\Controllers\\TestController.cs*",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAuwA0BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T11:00:39.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Program.cs",
+              "RelativeDocumentMoniker": "CandidateSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Program.cs",
+              "RelativeToolTip": "CandidateSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T11:02:45.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Question.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Views\\Test\\Question.cshtml",
+              "RelativeDocumentMoniker": "CandidateSystem\\Views\\Test\\Question.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Views\\Test\\Question.cshtml*",
+              "RelativeToolTip": "CandidateSystem\\Views\\Test\\Question.cshtml*",
+              "ViewState": "AgIAACUAAAAAAAAAAAAwwEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T10:57:40.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TestQuestionMapping.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Models\\TestQuestionMapping.cs",
+              "RelativeDocumentMoniker": "CandidateSystem\\Models\\TestQuestionMapping.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Models\\TestQuestionMapping.cs",
+              "RelativeToolTip": "CandidateSystem\\Models\\TestQuestionMapping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T06:05:43.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_LayoutCandidate.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Views\\Shared\\_LayoutCandidate.cshtml",
+              "RelativeDocumentMoniker": "CandidateSystem\\Views\\Shared\\_LayoutCandidate.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Views\\Shared\\_LayoutCandidate.cshtml",
+              "RelativeToolTip": "CandidateSystem\\Views\\Shared\\_LayoutCandidate.cshtml",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAuwGgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T10:34:40.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CourseList.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Views\\Manager\\CourseList.cshtml",
+              "RelativeDocumentMoniker": "CandidateSystem\\Views\\Manager\\CourseList.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Views\\Manager\\CourseList.cshtml",
+              "RelativeToolTip": "CandidateSystem\\Views\\Manager\\CourseList.cshtml",
+              "ViewState": "AgIAACwAAAAAAAAAAAAuwEoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T10:21:37.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TestList.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Views\\Manager\\TestList.cshtml",
+              "RelativeDocumentMoniker": "CandidateSystem\\Views\\Manager\\TestList.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Views\\Manager\\TestList.cshtml",
+              "RelativeToolTip": "CandidateSystem\\Views\\Manager\\TestList.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAAuwEcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T10:19:04.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AptiClearList.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Views\\Manager\\AptiClearList.cshtml",
+              "RelativeDocumentMoniker": "CandidateSystem\\Views\\Manager\\AptiClearList.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Views\\Manager\\AptiClearList.cshtml",
+              "RelativeToolTip": "CandidateSystem\\Views\\Manager\\AptiClearList.cshtml",
+              "ViewState": "AgIAACkAAAAAAAAAAAAuwEUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T10:17:49.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "QuestionList.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Views\\Manager\\QuestionList.cshtml",
+              "RelativeDocumentMoniker": "CandidateSystem\\Views\\Manager\\QuestionList.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Views\\Manager\\QuestionList.cshtml",
+              "RelativeToolTip": "CandidateSystem\\Views\\Manager\\QuestionList.cshtml",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAuwE8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T10:16:31.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CandidateList.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Views\\Manager\\CandidateList.cshtml",
+              "RelativeDocumentMoniker": "CandidateSystem\\Views\\Manager\\CandidateList.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Views\\Manager\\CandidateList.cshtml",
+              "RelativeToolTip": "CandidateSystem\\Views\\Manager\\CandidateList.cshtml",
+              "ViewState": "AgIAADoAAAAAAAAAAAAuwE8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T10:08:40.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Reports.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Views\\Manager\\Reports.cshtml",
+              "RelativeDocumentMoniker": "CandidateSystem\\Views\\Manager\\Reports.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Views\\Manager\\Reports.cshtml",
+              "RelativeToolTip": "CandidateSystem\\Views\\Manager\\Reports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T10:06:04.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Login.css",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\wwwroot\\css\\Login.css",
+              "RelativeDocumentMoniker": "CandidateSystem\\wwwroot\\css\\Login.css",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\wwwroot\\css\\Login.css",
+              "RelativeToolTip": "CandidateSystem\\wwwroot\\css\\Login.css",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAADcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-18T05:31:31.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_LayoutManager.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Views\\Shared\\_LayoutManager.cshtml",
+              "RelativeDocumentMoniker": "CandidateSystem\\Views\\Shared\\_LayoutManager.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Views\\Shared\\_LayoutManager.cshtml",
+              "RelativeToolTip": "CandidateSystem\\Views\\Shared\\_LayoutManager.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T05:32:42.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AdminLayout.css",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\wwwroot\\css\\AdminLayout.css",
+              "RelativeDocumentMoniker": "CandidateSystem\\wwwroot\\css\\AdminLayout.css",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\wwwroot\\css\\AdminLayout.css",
+              "RelativeToolTip": "CandidateSystem\\wwwroot\\css\\AdminLayout.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-18T05:30:57.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Views\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "CandidateSystem\\Views\\Auth\\Login.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\OnlineAptitude (1)\\OnlineAptitude\\CandidateSystem\\Views\\Auth\\Login.cshtml",
+              "RelativeToolTip": "CandidateSystem\\Views\\Auth\\Login.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAuwEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T05:26:22.66Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

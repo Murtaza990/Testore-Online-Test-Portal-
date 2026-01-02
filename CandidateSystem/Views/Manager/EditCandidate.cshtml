@@ -1,0 +1,72 @@
+@model CandidateSystem.Models.Candidate
+@{
+    Layout = "_LayoutManager";
+    ViewData["Title"] = "Edit Candidate";
+}
+
+<div class="container">
+    <h2>Edit Candidate</h2>
+    <form asp-action="EditCandidate" method="post">
+        <input type="hidden" asp-for="Id" />
+        <input type="hidden" asp-for="PersonalDetails.Id" />
+        <input type="hidden" asp-for="EducationDetails.Id" />
+        <input type="hidden" asp-for="WorkExperience.Id" />
+        
+        <!-- Reuse same structure as Add, generally you'd use a Partial View -->
+        <div class="card mb-4">
+            <div class="card-header bg-primary text-white">Login</div>
+            <div class="card-body">
+                 <label>Username</label><input asp-for="Username" class="form-control" />
+                 <label>Password</label><input asp-for="Password" class="form-control" />
+                 
+                 <label class="mt-2">Assign Test Course</label>
+                 <select asp-for="AssignedCourseId" class="form-control" asp-items="@(new SelectList(ViewBag.Courses, "Id", "Name"))">
+                    <option value="">-- Select Course --</option>
+                 </select>
+                <div class="col-md-12 mt-3">
+                    <label asp-for="AssignedTestId" class="form-label">Assign Test</label>
+                    <select asp-for="AssignedTestId" class="form-control"
+                            asp-items="@(new SelectList(ViewBag.Tests ?? new List<CandidateSystem.Models.Test>(), "Id", "TestName"))">
+                        <option value="">-- Select Test --</option>
+                    </select>
+                </div>
+                 <div class="form-check mt-3">
+                     <input asp-for="IsTestCompleted" type="checkbox" class="form-check-input" id="chkTest" />
+                     <label class="form-check-label" for="chkTest">Is Test Completed (Uncheck to allow Retake)</label>
+                 </div>
+            </div>
+        </div>
+        
+        <div class="card mb-4">
+            <div class="card-header">Personal Details</div>
+            <div class="card-body">
+                <label>Name</label><input asp-for="PersonalDetails.FullName" class="form-control" />
+                <label>Email</label><input asp-for="PersonalDetails.Email" class="form-control" />
+                <label>Phone</label><input asp-for="PersonalDetails.Phone" class="form-control" />
+                <label>Address</label><input asp-for="PersonalDetails.Address" class="form-control" />
+                <label>DOB</label><input asp-for="PersonalDetails.DOB" class="form-control" />
+            </div>
+        </div>
+
+        <div class="card mb-4">
+            <div class="card-header">Education Details</div>
+            <div class="card-body">
+                <label>Degree</label><input asp-for="EducationDetails.Degree" class="form-control" />
+                <label>University</label><input asp-for="EducationDetails.University" class="form-control" />
+                <label>Passing Year</label><input asp-for="EducationDetails.PassingYear" class="form-control" />
+                <label>Percentage</label><input asp-for="EducationDetails.Percentage" class="form-control" />
+            </div>
+        </div>
+
+        <div class="card mb-4">
+            <div class="card-header">Work Experience</div>
+            <div class="card-body">
+                <label>Company Name</label><input asp-for="WorkExperience.CompanyName" class="form-control" />
+                <label>Role</label><input asp-for="WorkExperience.Role" class="form-control" />
+                <label>Years of Exp</label><input asp-for="WorkExperience.YearsOfExperience" class="form-control" />
+            </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Update</button>
+    </form>
+</div>

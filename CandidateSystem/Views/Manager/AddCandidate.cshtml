@@ -1,0 +1,136 @@
+@model CandidateSystem.Models.Candidate
+@{
+    Layout = "_LayoutManager";
+    ViewData["Title"] = "Add Candidate";
+}
+
+<div class="container">
+    <h2>Add New Candidate</h2>
+    <hr />
+    <form asp-action="AddCandidate" method="post">
+
+        <!-- Login Credentials -->
+        <div class="card mb-4">
+            <div class="card-header bg-primary text-white">Login Credentials</div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label>Username</label>
+                        <input asp-for="Username" class="form-control" />
+                        <span asp-validation-for="Username" class="text-danger"></span>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label>Password</label>
+                        <input asp-for="Password" type="password" class="form-control" />
+                        <span asp-validation-for="Password" class="text-danger"></span>
+                    </div>
+                    <div class="col-md-12 mb-3">
+                        <label asp-for="AssignedCourseId" class="form-label">Assign Test Course</label>
+                        <select asp-for="AssignedCourseId" class="form-control" asp-items="@(new SelectList(ViewBag.Courses, "Id", "Name"))">
+                            <option value="">-- Select Course --</option>
+                        </select>
+                        <span asp-validation-for="AssignedCourseId" class="text-danger"></span>
+                    </div>
+                    <div class="col-md-12 mb-3">
+                        <label asp-for="AssignedTestId" class="form-label">Assign Test</label>
+                        <select asp-for="AssignedTestId" class="form-control"
+                                asp-items="@(new SelectList(ViewBag.Tests ?? new List<CandidateSystem.Models.Test>(), "Id", "TestName"))">
+                            <option value="">-- Select Test --</option>
+                        </select>
+                        <span asp-validation-for="AssignedTestId" class="text-danger"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Personal Details -->
+        <div class="card mb-4">
+            <div class="card-header bg-info text-white">Personal Details</div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label>Full Name</label>
+                        <input asp-for="PersonalDetails.FullName" class="form-control" />
+                        <span asp-validation-for="PersonalDetails.FullName" class="text-danger"></span>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label>Email</label>
+                        <input asp-for="PersonalDetails.Email" type="email" class="form-control" />
+                        <span asp-validation-for="PersonalDetails.Email" class="text-danger"></span>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label>Phone</label>
+                        <input asp-for="PersonalDetails.Phone" class="form-control" />
+                        <span asp-validation-for="PersonalDetails.Phone" class="text-danger"></span>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label>Date of Birth</label>
+                        <input asp-for="PersonalDetails.DOB" type="date" class="form-control" />
+                        <span asp-validation-for="PersonalDetails.DOB" class="text-danger"></span>
+                    </div>
+                    <div class="col-12 mb-3">
+                        <label>Address</label>
+                        <textarea asp-for="PersonalDetails.Address" class="form-control"></textarea>
+                        <span asp-validation-for="PersonalDetails.Address" class="text-danger"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Education Details -->
+        <div class="card mb-4">
+            <div class="card-header bg-warning">Education Details</div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-3 mb-3">
+                        <label>Degree</label>
+                        <input asp-for="EducationDetails.Degree" class="form-control" />
+                        <span asp-validation-for="EducationDetails.Degree" class="text-danger"></span>
+                    </div>
+                    <div class="col-md-3 mb-3">
+                        <label>University</label>
+                        <input asp-for="EducationDetails.University" class="form-control" />
+                        <span asp-validation-for="EducationDetails.University" class="text-danger"></span>
+                    </div>
+                    <div class="col-md-3 mb-3">
+                        <label>Passing Year</label>
+                        <input asp-for="EducationDetails.PassingYear" class="form-control" />
+                        <span asp-validation-for="EducationDetails.PassingYear" class="text-danger"></span>
+                    </div>
+                    <div class="col-md-3 mb-3">
+                        <label>Percentage</label>
+                        <input asp-for="EducationDetails.Percentage" class="form-control" />
+                        <span asp-validation-for="EducationDetails.Percentage" class="text-danger"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Work Experience -->
+        <div class="card mb-4">
+            <div class="card-header bg-secondary text-white">Work Experience</div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-4 mb-3">
+                        <label>Company Name</label>
+                        <input asp-for="WorkExperience.CompanyName" class="form-control" />
+                        <span asp-validation-for="WorkExperience.CompanyName" class="text-danger"></span>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <label>Role</label>
+                        <input asp-for="WorkExperience.Role" class="form-control" />
+                        <span asp-validation-for="WorkExperience.Role" class="text-danger"></span>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <label>Years of Exp</label>
+                        <input asp-for="WorkExperience.YearsOfExperience" class="form-control" />
+                        <span asp-validation-for="WorkExperience.YearsOfExperience" class="text-danger"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <button type="submit" class="btn btn-success btn-lg">Save Candidate</button>
+        <a href="/Manager/CandidateList" class="btn btn-secondary btn-lg">Back</a>
+    </form>
+</div>

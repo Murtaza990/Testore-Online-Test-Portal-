@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Testora Admin Panel</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/AdminLayout.css" />
+</head>
+<body>
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <div class="brand">Testora</div>
+        <a class="nav-link active" href="/Manager/Dashboard"><div class="icon">📊</div><span>Dashboard</span></a>
+        <a class="nav-link" href="/Manager/Candidates"><div class="icon">👨‍🎓</div><span>Candidates</span></a>
+        <a class="nav-link" href="/Manager/QuestionList"><div class="icon">❓</div><span>Questions</span></a>
+        <a class="nav-link" href="/Manager/TestList"><div class="icon">📝</div><span>Test</span></a>
+        <a class="nav-link" href="/Manager/AptiClearList"><div class="icon">✅</div><span>AptiClear</span></a>
+        <a class="nav-link" href="/Manager/Reports"><div class="icon">📈</div><span>Reports</span></a>
+        <a class="nav-link" href="/Manager/CourseList"><div class="icon">📚</div><span>Subjects</span></a>
+        <a class="nav-link text-danger" href="/Auth/Logout"><div class="icon">🚪</div><span>Logout</span></a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content" id="main-content">
+
+        <div class="topbar d-flex align-items-center justify-content-between px-3 py-2">
+            <div class="toggle" id="toggle" style="font-size:22px; cursor:pointer;">☰</div>
+            <div class="fw-semibold ms-auto">@ViewData["Title"]</div>
+        </div>
+
+
+        <!-- Page-specific content will be rendered here -->
+        @RenderBody()
+
+        <div class="footer">&copy; All Rights Reserved to <b>Testora</b></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    @RenderSection("Scripts", required: false)
+
+    <script>
+        const sidebar = document.getElementById('sidebar');
+        const mainContent = document.getElementById('main-content');
+        const toggle = document.getElementById('toggle');
+        toggle.onclick = () => {
+            if(window.innerWidth <= 992){
+                sidebar.classList.toggle('show');
+            } else {
+                sidebar.classList.toggle('collapsed');
+                mainContent.classList.toggle('expanded');
+            }
+        }
+    </script>
+</body>
+</html>

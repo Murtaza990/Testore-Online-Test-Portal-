@@ -1,0 +1,69 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>Login - Candidate Interview System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Login CSS -->
+    <link rel="stylesheet" href="~/css/Login.css" />
+</head>
+<body>
+
+    <!-- Animated Background -->
+    <div class="bg-container"></div>
+
+    <!-- Login Box -->
+    <div class="login-wrapper">
+        <div class="login-box">
+            <h2>Aptitude Test Login</h2>
+
+            @if (ViewBag.Error != null)
+            {
+                <div class="error-msg" id="errorMsg">@ViewBag.Error</div>
+            }
+
+            <form method="post" action="/Auth/Login">
+
+                <div class="user-box">
+                    <input type="text" name="username" required />
+                    <label>Username</label>
+                </div>
+
+                <div class="user-box">
+                    <input type="password" name="password" id="password" required />
+                    <label>Password</label>
+                    <span class="toggle-password" onclick="togglePassword()">👁</span>
+                </div>
+
+                <button type="submit" class="login-btn">
+                    Login
+                </button>
+
+            </form>
+        </div>
+    </div>
+
+    <script>
+        function togglePassword() {
+            const pass = document.getElementById('password');
+            pass.type = pass.type === 'password' ? 'text' : 'password';
+        }
+        const errorBox = document.getElementById('errorMsg');
+        if (errorBox) {
+            setTimeout(() => {
+                errorBox.classList.add('hide');
+            }, 2000);
+
+            setTimeout(() => {
+                errorBox.remove();
+            }, 2600);
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,174 @@
+﻿/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+    min-height: 100vh;
+    font-family: 'Inter', system-ui, sans-serif;
+    background: #ffffff; /* PURE WHITE */
+    overflow: hidden;
+}
+
+/* ===== BACKGROUND (PURE WHITE + NAVY DROPS) ===== */
+.bg-container {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    /* HARD WHITE LOCK */
+    background-color: #ffffff !important;
+    /* NAVY DROPS (MATCH LOGIN FORM) */
+    background-image: radial-gradient(2px 120px at 10% 0%, rgba(2,6,23,.25), transparent 70%), radial-gradient(2px 120px at 30% 20%, rgba(2,6,23,.25), transparent 70%), radial-gradient(2px 120px at 50% 40%, rgba(2,6,23,.25), transparent 70%), radial-gradient(2px 120px at 70% 60%, rgba(2,6,23,.25), transparent 70%), radial-gradient(2px 120px at 90% 80%, rgba(2,6,23,.25), transparent 70%),
+    /* SMALL BLUE GLOWS */
+    radial-gradient(2px 2px at 25% 30%, rgba(37,99,235,.8), transparent), radial-gradient(2px 2px at 55% 50%, rgba(37,99,235,.8), transparent), radial-gradient(2px 2px at 75% 70%, rgba(37,99,235,.8), transparent);
+    background-size: 320px 260px;
+    animation: bgMove 140s linear infinite;
+}
+
+@keyframes bgMove {
+    from {
+        background-position: 0 0;
+    }
+
+    to {
+        background-position: 0 8000px;
+    }
+}
+
+/* ===== LOGIN WRAPPER ===== */
+.login-wrapper {
+    position: relative;
+    z-index: 2;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* ===== LOGIN BOX ===== */
+.login-box {
+    width: 420px;
+    padding: 40px;
+    background: #020617; /* NAVY */
+    border-radius: 18px;
+    box-shadow: 0 25px 50px rgba(0,0,0,.65), 0 0 0 1px rgba(148,163,184,.05), 0 0 90px rgba(37,99,235,.18);
+}
+
+    /* ===== TITLE ===== */
+    .login-box h2 {
+        margin-bottom: 30px;
+        text-align: center;
+        color: #ffffff;
+        font-weight: 600;
+        letter-spacing: .5px;
+    }
+
+/* ===== INPUT GROUP ===== */
+.user-box {
+    position: relative;
+    margin-bottom: 30px;
+}
+
+    .user-box input {
+        width: 100%;
+        padding: 12px 36px 12px 0;
+        font-size: 16px;
+        color: #ffffff;
+        border: none;
+        border-bottom: 1px solid #475569;
+        background: transparent;
+        outline: none;
+    }
+
+    .user-box label {
+        position: absolute;
+        top: 12px;
+        left: 0;
+        font-size: 14px;
+        color: #94a3b8;
+        pointer-events: none;
+        transition: .3s ease;
+    }
+
+    .user-box input:focus ~ label,
+    .user-box input:valid ~ label {
+        top: -10px;
+        font-size: 12px;
+        color: #38bdf8;
+    }
+
+/* ===== PASSWORD TOGGLE ===== */
+.toggle-password {
+    position: absolute;
+    right: 0;
+    top: 12px;
+    font-size: 15px;
+    cursor: pointer;
+    color: #94a3b8;
+    transition: .2s;
+}
+
+    .toggle-password:hover {
+        color: #38bdf8;
+    }
+
+/* ===== LOGIN BUTTON ===== */
+.login-btn {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all .25s ease;
+}
+
+    .login-btn:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 12px 30px rgba(37,99,235,.45);
+    }
+
+    .login-btn:active {
+        transform: translateY(0);
+        box-shadow: 0 6px 16px rgba(37,99,235,.35);
+    }
+
+/* ===== ERROR MESSAGE ===== */
+.error-msg {
+    background: #7f1d1d;
+    color: #ffffff;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    text-align: center;
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity .5s ease, transform .5s ease;
+}
+
+    .error-msg.hide {
+        opacity: 0;
+        transform: translateY(-12px);
+    }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .login-box {
+        width: 100%;
+        padding: 32px 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .login-box {
+        border-radius: 14px;
+    }
+}
